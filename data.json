@@ -1,0 +1,18 @@
+[
+    {
+        "Name": "Yashita Kushwah",
+        "Email": "yashitakushwah@gmail.com",
+        "Age": 20,
+        "Pin": 4243,
+        "Account_No.": "L^Ca351",
+        "Balance": 17000,
+        "Transactions": [
+            {
+                "Type": "Deposit",
+                "Amount": 7000,
+                "Date & Time": "23-12-2026 09:02:39 PM",
+                "Balance": 17000
+            }
+        ]
+    }
+]
